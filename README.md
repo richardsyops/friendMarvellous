@@ -1,6 +1,6 @@
-# Made for Mirable
+# Made for Marvellous
 
-A browser-based birthday surprise microsite with a personalized greeting, media, language support and optional account/settings integrations.
+A browser-based birthday surprise for Marvellous, with an interactive greeting, local media, language switching and optional account/settings integrations.
 
 Vietnamese is the default language; visitors can switch to English using the page language control.
 
